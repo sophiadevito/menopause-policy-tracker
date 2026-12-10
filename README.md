@@ -1,6 +1,6 @@
 # U.S. Menopause Policy Tracker
 
-An interactive map of U.S. state menopause laws, bills, executive orders and resolutions since 2024, with plain-language summaries of what applies in each state. An independent student project by Sophia DeVito and Cleo, Harvard Master in Design Engineering.
+An interactive map of U.S. state menopause laws, bills, executive orders and resolutions since 2024, with plain-language summaries of what applies in each state. An independent student project by Sophia DeVito and Cleo Pontone, Harvard Master in Design Engineering.
 
 - **Status as of:** December 9, 2026
 - **Master data:** the "Menopause Legislation Map – Data" Google Sheet (edit there, not in these files)

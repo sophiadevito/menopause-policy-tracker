@@ -84,6 +84,15 @@ h1 { margin: 0; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.12; font-wei
 .byline { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .banner { background: var(--banner-bg); color: var(--banner-ink); border-radius: var(--r); padding: 8px 12px; font-size: 13.5px; }
 
+/* AI transparency note */
+.ainote { background: var(--surface-2); border-radius: var(--r); padding: 9px 12px; font-size: 13.5px; color: var(--ink-2); max-width: 90ch; margin-top: -6px; }
+.ainote summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.ainote summary::-webkit-details-marker { display: none; }
+.ainote .tag-ai { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--bg); background: var(--ink-2); border-radius: 4px; padding: 1px 6px; }
+.ainote .more { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.ainote[open] .more { display: none; }
+.ainote p { margin: 8px 0 0; }
+
 /* site nav (shared with about.html) */
 .sitenav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px 16px; font-size: 14px; margin-bottom: -10px; }
 .sitenav .brand { font-weight: 800; color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
@@ -211,6 +220,12 @@ footer p { margin: 0; }
     <p class="dek">State laws, bills, executive orders and resolutions since 2024. Play the timeline to watch states change, or pick a state to see what applies to you.</p>
     <div class="byline"><span>Status as of <b>Dec 9, 2026</b></span><span>Source: MEC Comprehensive Review of Menopause-Related Legislation (Sept 18, 2026), checked against state legislature and governor websites</span></div>
   </header>
+
+  <details class="ainote">
+    <summary><span class="tag-ai">AI disclosure</span><span>This tracker was built with help from AI. Always check the official text before acting.</span><span class="more">How we used it</span></summary>
+    <p>We used Claude, an AI model made by Anthropic, to help pull data from the source report, check bill statuses and dates against official legislature and government websites, draft the plain-language summaries, and build this site.</p>
+    <p>We review everything produced by the AI and understand it can make mistakes, so if you spot an error, <a href="about.html#contact">please tell us</a>.</p>
+  </details>
 
   <div class="controls">
     <div class="ctl" style="flex:1 1 520px">
